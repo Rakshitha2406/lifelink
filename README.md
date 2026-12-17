@@ -65,45 +65,13 @@ lifelink-system/
 
 ---
 
-## ⚙️ Installation & Running
+## 🌐 Deployment & Public Access
 
-### Step 1: Open Terminal in Project Directory
-```powershell
-cd C:\Users\MEGHANA\.gemini\antigravity\scratch\lifelink-system
-```
+The application is deployed publicly on **Render** using `render.yaml`:
 
-### Step 2: Activate Virtual Environment
-```powershell
-.\.venv\Scripts\activate
-```
-*(Or if creating a fresh environment: `python -m venv .venv` followed by `pip install -r requirements.txt`)*
+- **Public Application URL:** [https://lifelink-system-p8vw.onrender.com/](https://lifelink-system-p8vw.onrender.com/)
 
-### Step 3 (Optional): Configure MySQL
-If you have MySQL running (via XAMPP, MySQL Workbench, or Windows Service):
-1. Open `.env` and verify your credentials:
-   ```ini
-   MYSQL_HOST=localhost
-   MYSQL_PORT=3306
-   MYSQL_USER=root
-   MYSQL_PASSWORD=your_mysql_password
-   MYSQL_DB=lifelink_db
-   ```
-2. Initialize the MySQL database and tables:
-   ```powershell
-   python init_mysql.py
-   ```
-   *(Alternatively, you can import `schema.sql` directly into phpMyAdmin or MySQL CLI)*
-
-> **Note**: If MySQL is not running on your machine, the system will **automatically fall back to SQLite** (`lifelink.db`) so the application runs immediately with zero setup hurdles!
-
-### Step 4: Start the Server
-```powershell
-python app.py
-```
-Or simply double-click `run.bat`!
-
-### Step 5: Open in Browser
-Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your web browser.
+Open the link above directly in any web browser to use LifeLink without local setup.
 
 ---
 
