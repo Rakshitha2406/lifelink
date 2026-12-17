@@ -2,6 +2,9 @@
 
 A centralized emergency healthcare platform connecting hospitals, accredited blood banks, and verified voluntary blood donors to streamline emergency blood search and eliminate critical delays during life-threatening medical emergencies.
 
+## 🌐 Live Public Application
+- **Public URL (Render):** [https://lifelink-system-p8vw.onrender.com/](https://lifelink-system-p8vw.onrender.com/)
+
 ---
 
 ## 🚀 Key Modifications Implemented
